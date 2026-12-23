@@ -748,7 +748,7 @@ function bonusMap(n){
 // GAME STATE — the original shell is captured before any game or player state is drawn.
 const originalHTML='<!doctype html>\n'+document.documentElement.outerHTML;
 const custom=JSON.parse($('dedication').textContent);
-const defaultLetter='我最可爱的小宝宝，\n\n圣诞老人问我想要什么。\n我说，想要你冰凉的小手伸进我的口袋，想要和你把饼干烤到有一点点焦，还想在你睡着以后，偷偷把礼物塞到树底下。\n\n他说，这些愿望你自己就能实现呀。\n\n所以我先用一颗颗小像素，给我们盖了一间会下雪的房子。等见到你的时候，再把剩下的愿望一个个补上。\n\n圣诞快乐，宝宝。\n圣诞节的抱抱，等你来领。 ♥';
+const defaultLetter='我最可爱的尹悦小宝宝，\n\n圣诞老人问我想要什么。\n我说，想要你冰凉的小手伸进我的口袋，想要和你把饼干烤到有一点点焦，还想在你睡着以后，偷偷把礼物塞到树底下。\n\n他说，这些愿望你自己就能实现呀。\n\n所以我先用一颗颗小像素，给我们盖了一间会下雪的房子。等见到你的时候，再把剩下的愿望一个个补上。\n\n圣诞快乐，宝宝。\n圣诞节的抱抱，等你来领。 ♥';
 const KEY='lovehouse.snow.1'+(custom?'.gift':'');
 const fresh=()=>({best:Array(15).fill(0),keeps:[],deco:[0,0,0,0,0],viewed:[],extra:0,sound:true,started:false});
 let save=fresh(),writable=true;
